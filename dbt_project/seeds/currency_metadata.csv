@@ -1,0 +1,27 @@
+currency_code,currency_name,country,region
+FXAUDCAD,Australian Dollar,Australia,Asia-Pacific
+FXBRLCAD,Brazilian Real,Brazil,South America
+FXCNYCAD,Chinese Renminbi,China,Asia-Pacific
+FXEURCAD,Euro,Eurozone,Europe
+FXGBPCAD,British Pound,United Kingdom,Europe
+FXHKDCAD,Hong Kong Dollar,Hong Kong,Asia-Pacific
+FXIDRCAD,Indonesian Rupiah,Indonesia,Asia-Pacific
+FXINRCAD,Indian Rupee,India,Asia-Pacific
+FXJPYCAD,Japanese Yen,Japan,Asia-Pacific
+FXKRWCAD,South Korean Won,South Korea,Asia-Pacific
+FXMXNCAD,Mexican Peso,Mexico,North America
+FXMYRCAD,Malaysian Ringgit,Malaysia,Asia-Pacific
+FXNOKCAD,Norwegian Krone,Norway,Europe
+FXNZDCAD,New Zealand Dollar,New Zealand,Asia-Pacific
+FXPENCAD,Peruvian Sol,Peru,South America
+FXRUBCAD,Russian Ruble,Russia,Europe
+FXSARCAD,Saudi Riyal,Saudi Arabia,Middle East
+FXSEKCAD,Swedish Krona,Sweden,Europe
+FXSGDCAD,Singapore Dollar,Singapore,Asia-Pacific
+FXCHFCAD,Swiss Franc,Switzerland,Europe
+FXTHBCAD,Thai Baht,Thailand,Asia-Pacific
+FXTRYCAD,Turkish Lira,Turkey,Europe
+FXTWDCAD,Taiwanese Dollar,Taiwan,Asia-Pacific
+FXUSDCAD,US Dollar,United States,North America
+FXVNDCAD,Vietnamese Dong,Vietnam,Asia-Pacific
+FXZARCAD,South African Rand,South Africa,Africa

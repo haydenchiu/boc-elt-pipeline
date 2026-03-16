@@ -1,0 +1,42 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.py[oc]
+*.egg-info
+build/
+dist/
+wheels/
+.venv
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# dbt artifacts (rebuilt inside container)
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+
+# Airflow local artifacts
+logs/
+airflow.db
+
+# IDE / OS
+.vscode/
+.cursor/
+.idea/
+*.swp
+.DS_Store
+
+# Docker (avoid recursive build context)
+docker-compose.yml
+Dockerfile
+
+# Misc
+*.md
+uv.lock
+*.code-workspace

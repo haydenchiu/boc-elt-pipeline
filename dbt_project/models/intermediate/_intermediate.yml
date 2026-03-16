@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: int_fx_rates_enriched
+    description: >
+      FX rates enriched with currency metadata (country, region)
+      from the seed table.
+    columns:
+      - name: observation_date
+        tests: [not_null]
+      - name: currency_code
+        tests: [not_null]
+      - name: currency_name
+        tests: [not_null]
+      - name: country
+        tests: [not_null]
+      - name: region
+        tests: [not_null]
+      - name: exchange_rate_cad
+        tests: [not_null]

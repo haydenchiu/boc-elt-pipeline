@@ -1,0 +1,51 @@
+version: 2
+
+sources:
+  - name: raw
+    database: "{{ env_var('SNOWFLAKE_DATABASE', 'BOC_DATA') }}"
+    schema: RAW
+    tables:
+      - name: raw_fx_rates
+        description: Raw daily FX rates loaded from the Bank of Canada Valet API.
+        columns:
+          - name: observation_date
+            tests: [not_null]
+          - name: currency_code
+            tests: [not_null]
+          - name: exchange_rate
+            tests: [not_null]
+
+      - name: raw_bond_yields
+        description: Raw Government of Canada bond yield observations from the Valet API.
+        columns:
+          - name: observation_date
+            tests: [not_null]
+          - name: bond_series
+            tests: [not_null]
+          - name: yield_value
+            tests: [not_null]
+
+models:
+  - name: stg_fx_rates
+    description: >
+      Cleaned daily exchange rates. One row per date per currency pair,
+      with the rate expressed as units of foreign currency per 1 CAD.
+    columns:
+      - name: observation_date
+        tests: [not_null]
+      - name: currency_code
+        tests: [not_null]
+      - name: exchange_rate_cad
+        tests: [not_null]
+
+  - name: stg_bond_yields
+    description: >
+      Cleaned Government of Canada bond yield observations.
+      One row per date per bond series.
+    columns:
+      - name: observation_date
+        tests: [not_null]
+      - name: bond_series
+        tests: [not_null]
+      - name: yield_pct
+        tests: [not_null]
